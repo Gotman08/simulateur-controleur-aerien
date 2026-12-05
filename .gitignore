@@ -55,6 +55,22 @@ docs/article/*.aux
 docs/article/*.log
 docs/article/*.out
 docs/article/figures/
+# artefacts de compilation LaTeX (soutenance, rapports)
+presentation/*.aux
+presentation/*.log
+presentation/*.nav
+presentation/*.out
+presentation/*.snm
+presentation/*.toc
+presentation/*.vrb
+rapport_final/*.aux
+rapport_final/*.log
+rapport_final/*.out
+rapport_final/*.toc
+rapport_voicechat/*.aux
+rapport_voicechat/*.log
+rapport_voicechat/*.out
+rapport_voicechat/*.toc
 # journaux de serveurs de bench (diagnostic uniquement)
 bench/results/server_*.log
 bench/results/llm_usage.jsonl
