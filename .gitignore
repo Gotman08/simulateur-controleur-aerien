@@ -67,6 +67,8 @@ rapport_final/*.aux
 rapport_final/*.log
 rapport_final/*.out
 rapport_final/*.toc
+rapport_final/*.lof
+rapport_final/*.lot
 rapport_voicechat/*.aux
 rapport_voicechat/*.log
 rapport_voicechat/*.out
