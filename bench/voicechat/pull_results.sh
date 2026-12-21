@@ -16,6 +16,17 @@ JOBID="${1:?jobid requis}"
 ETAPE="${2:-complet}"
 DEST="${3:-bench/results/voicechat_raw}"
 
+# JOBID et ETAPE sont recopies dans une commande executee par ssh puis bash -c
+# sur ROMEO : on n'accepte que des caracteres sans effet pour le shell distant.
+if [[ ! "$JOBID" =~ ^[0-9]+(_[0-9]+)?$ ]]; then
+    echo "[pull] jobid invalide : '$JOBID' (attendu : 695845 ou 695845_3)" >&2
+    exit 2
+fi
+if [[ ! "$ETAPE" =~ ^[A-Za-z0-9][A-Za-z0-9._-]*$ ]]; then
+    echo "[pull] etape invalide : '$ETAPE' (lettres, chiffres, . _ - seulement)" >&2
+    exit 2
+fi
+
 mkdir -p "$DEST"
 TMP="$(mktemp -t vcpull.XXXXXX)"
 
